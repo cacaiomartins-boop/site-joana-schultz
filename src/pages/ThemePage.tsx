@@ -1,14 +1,14 @@
 import { Link, Navigate, useParams } from "react-router-dom";
 import { clinic, messages, themes } from "../data/clinic";
 import { useSeo } from "../components/Seo";
-import { themeLd } from "../data/schema";
+import { themeSeo } from "../data/seo";
 import { FaqList } from "../components/Faq";
 import { Eyebrow, FitBox, IconArrow, Reveal, SplitHeading, ThemeIcon, WhatsAppButton } from "../components/ui";
 
 export function ThemePage() {
   const { slug } = useParams();
   const theme = themes.find((t) => t.slug === slug);
-  useSeo({ title: theme ? (theme.slug === "terapia-online" ? `Terapia online com psicóloga clínica | ${clinic.displayName}` : `Terapia para ${theme.label.toLowerCase()} | ${clinic.displayName}`) : clinic.seo.title, description: theme?.page.metaDescription ?? clinic.seo.description, path: theme ? `/terapia/${theme.slug}` : "/", jsonLd: theme ? themeLd(theme) : undefined });
+  useSeo(themeSeo(slug));
   if (!theme) return <Navigate to="/" replace />;
   const p = theme.page;
   const others = themes.filter((t) => t.slug !== theme.slug);

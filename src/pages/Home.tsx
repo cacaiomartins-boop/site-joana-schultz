@@ -1,6 +1,5 @@
 import { useSeo } from "../components/Seo";
-import { clinic } from "../data/clinic";
-import { homeLd } from "../data/schema";
+import { homeSeo, notFoundSeo } from "../data/seo";
 import { Hero } from "../components/Hero";
 import { Mirror } from "../components/Mirror";
 import { Manifesto } from "../components/Manifesto";
@@ -13,7 +12,7 @@ import { Faq } from "../components/Faq";
 import { Contact } from "../components/Contact";
 
 export function Home({ notFound = false }: { notFound?: boolean }) {
-  useSeo({ title: clinic.seo.title, description: "Psicóloga clínica no Rio de Janeiro. Psicoterapia online e presencial para adolescentes, adultos e idosos. Agende pelo WhatsApp.", path: "/", noindex: notFound, jsonLd: notFound ? undefined : homeLd });
+  useSeo(notFound ? notFoundSeo : homeSeo);
   return (
     <>
       <Hero />

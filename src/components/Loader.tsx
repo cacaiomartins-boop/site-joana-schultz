@@ -8,6 +8,7 @@ let decided: boolean | null = null;
 
 /** Decide uma única vez se o loader aparece (1ª visita da sessão, sem reduced-motion). */
 export function shouldShowIntro() {
+  if (typeof window === "undefined") return true; // pré-renderização: mesmo HTML da 1ª visita
   if (decided === null) {
     let seen = false;
     try { seen = window.sessionStorage.getItem(KEY) === "1"; } catch { seen = true; }
