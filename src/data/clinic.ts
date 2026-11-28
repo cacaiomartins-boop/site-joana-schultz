@@ -452,13 +452,13 @@ export const about = {
   title: "Prazer, *eu sou a Joana.*",
   paragraphs: [
     "Há momentos em que o sofrimento emocional ultrapassa aquilo que conseguimos expressar em palavras e também se manifesta no corpo. Meu trabalho é acolher essa experiência de forma integral, respeitando a singularidade e a história de cada pessoa.",
-    "Sou psicóloga clínica, com mais de 20 anos de experiência e formação em Psicologia Clínica na abordagem Existencial-Fenomenológica, Psicotraumatologia, Saúde Materno-Infantil e Transtornos Adictivos. Minha abordagem integra aspectos emocionais, relacionais e corporais, buscando compreender também os sentidos que os sintomas assumem na história de cada pessoa.",
+    "Sou psicóloga clínica, com mais de 20 anos de experiência e pós-graduação em Psicologia Clínica Existencial-Fenomenológica (IFEN), Saúde Materno-Infantil (UFRJ), Psicotraumatologia (UniFast) e Transtornos Adictivos (PUC-Rio). Minha abordagem integra aspectos emocionais, relacionais e corporais, buscando compreender também os sentidos que os sintomas assumem na história de cada pessoa.",
     "Acompanho ansiedade, burnout, depressão, luto, trauma, transtorno afetivo bipolar, transtorno de personalidade borderline, transtornos alimentares, compulsão por compras, transtorno do jogo e dependências químicas, entre outras demandas. Atendo adolescentes, adultos e idosos, presencialmente e online.",
   ],
   quote: "Cada pessoa tem uma história que merece ser escutada. É isso que me move no consultório.",
   signature: "JOANA SCHULTZ · PSICÓLOGA",
   credentials: [
-    { label: "Formação", value: "Psicologia Clínica Existencial-Fenomenológica, Psicotraumatologia, Saúde Materno-Infantil e Transtornos Adictivos" },
+    { label: "Formação", value: "Pós em Psicologia Clínica Existencial-Fenomenológica (IFEN) · Pós em Saúde Materno-Infantil (UFRJ) · Psicotraumatologia (UniFast) · Transtornos Adictivos (PUC-Rio)" },
     { label: "Experiência", value: "Psicóloga clínica há mais de 20 anos" },
     { label: "Abordagem", value: "Existencial-Fenomenológica, com recursos corporais" },
     { label: "Registro profissional", value: clinic.registry, verify: true },
