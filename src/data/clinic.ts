@@ -7,7 +7,7 @@
 const WHATSAPP_NUMBER = "5521981057372";
 
 export const clinic = {
-  url: "https://TODO-dominio.com.br", // TODO: domínio da Joana (o irmão dela registrou; descobrir a plataforma)
+  url: "https://www.joanaschultz.com.br",
   displayName: "Joana Schultz", // TODO confirmar nome de exibição (LinkedIn: Joana Ayla Donzelli Schultz)
   fullName: "Joana Ayla Donzelli Schultz",
   firstName: "Joana",
@@ -37,7 +37,7 @@ export const clinic = {
   instagram: { handle: "", url: "" }, // ela não tem tempo para redes; deixar vazio
   yearsStat: { value: 20, plus: true, label: "anos de profissão" }, // "formada há mais de 20 anos" (TODO ano exato)
   seo: {
-    title: "Psicóloga clínica no Rio de Janeiro | Terapia online e presencial · Joana Schultz",
+    title: "Psicóloga clínica no Rio de Janeiro | Joana Schultz",
     description:
       "Psicóloga clínica no Rio de Janeiro, abordagem existencial-fenomenológica. Psicoterapia online e presencial para adolescentes, adultos e idosos: ansiedade, burnout, depressão, bipolaridade, borderline, transtornos alimentares, dependências e trauma. Agende pelo WhatsApp.",
   },
@@ -92,7 +92,7 @@ export const hero = {
     { icon: "shield", title: "Trauma e luto", text: "Acolhimento no seu ritmo.", slug: "trauma-e-experiencias-dificeis" },
   ],
   image: {
-    src: "/img/joana.png",
+    src: "/img/joana.webp",
     alt: "Joana Schultz, psicóloga, em retrato de frente com expressão tranquila", // TODO trocar por foto mais recente
   },
 };

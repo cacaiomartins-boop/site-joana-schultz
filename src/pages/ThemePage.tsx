@@ -1,18 +1,14 @@
-import { useEffect } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { clinic, messages, themes } from "../data/clinic";
+import { useSeo } from "../components/Seo";
+import { themeLd } from "../data/schema";
 import { FaqList } from "../components/Faq";
 import { Eyebrow, FitBox, IconArrow, Reveal, SplitHeading, ThemeIcon, WhatsAppButton } from "../components/ui";
 
 export function ThemePage() {
   const { slug } = useParams();
   const theme = themes.find((t) => t.slug === slug);
-  useEffect(() => {
-    if (!theme) return;
-    document.title = `Terapia para ${theme.label.toLowerCase()} no ${clinic.city} · ${clinic.displayName}`;
-    document.querySelector('meta[name="description"]')?.setAttribute("content", theme.page.metaDescription);
-    return () => { document.title = clinic.seo.title; document.querySelector('meta[name="description"]')?.setAttribute("content", clinic.seo.description); };
-  }, [theme]);
+  useSeo({ title: theme ? (theme.slug === "terapia-online" ? `Terapia online com psicóloga clínica | ${clinic.displayName}` : `Terapia para ${theme.label.toLowerCase()} | ${clinic.displayName}`) : clinic.seo.title, description: theme?.page.metaDescription ?? clinic.seo.description, path: theme ? `/terapia/${theme.slug}` : "/", jsonLd: theme ? themeLd(theme) : undefined });
   if (!theme) return <Navigate to="/" replace />;
   const p = theme.page;
   const others = themes.filter((t) => t.slug !== theme.slug);

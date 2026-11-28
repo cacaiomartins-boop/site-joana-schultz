@@ -1,7 +1,9 @@
 import { clinic, privacyText } from "../data/clinic";
+import { useSeo } from "../components/Seo";
 import { Eyebrow, Reveal } from "../components/ui";
 
 export function Privacy() {
+  useSeo({ title: `Política de privacidade | ${clinic.displayName}`, description: `Como ${clinic.displayName}, psicóloga clínica, trata os dados pessoais de quem entra em contato pelo site, conforme a LGPD.`, path: "/privacidade" });
   return (
     <section className="bg-cream pb-24 pt-[9rem] sm:pt-[11rem] lg:pb-32">
       <div className="container-site max-w-[52rem]">
