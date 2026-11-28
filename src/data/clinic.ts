@@ -37,9 +37,9 @@ export const clinic = {
   instagram: { handle: "", url: "" }, // ela não tem tempo para redes; deixar vazio
   yearsStat: { value: 20, plus: true, label: "anos de profissão" }, // "formada há mais de 20 anos" (TODO ano exato)
   seo: {
-    title: "Psicóloga no Rio de Janeiro | Terapia online e presencial · Joana Schultz",
+    title: "Psicóloga clínica no Rio de Janeiro | Terapia online e presencial · Joana Schultz",
     description:
-      "Psicóloga clínica e psicoterapeuta corporal no Rio de Janeiro. Psicoterapia online e presencial para adolescentes, adultos e idosos: ansiedade, trauma, burnout, depressão, luto e dependências. Agende pelo WhatsApp.",
+      "Psicóloga clínica no Rio de Janeiro, abordagem existencial-fenomenológica. Psicoterapia online e presencial para adolescentes, adultos e idosos: ansiedade, burnout, depressão, bipolaridade, borderline, transtornos alimentares, dependências e trauma. Agende pelo WhatsApp.",
   },
 };
 
@@ -79,13 +79,13 @@ export const nav = [
 /* Hero                                                                */
 /* ------------------------------------------------------------------ */
 export const hero = {
-  eyebrow: ["Psicologia", "Corpo e mente", "Todas as idades"],
-  title: "Sua mente já entende. O corpo ainda *não relaxou.*",
+  eyebrow: ["Psicologia clínica", "Existencial-fenomenológica", "Todas as idades"],
+  title: "Cada sintoma tem uma história *para ser escutada.*",
   subtitle:
-    "Psicoterapia para adolescentes, adultos e idosos que querem compreender o que sentem, cuidar do corpo e das emoções e alcançar mudanças concretas, com escuta cuidadosa e objetivos claros.",
+    "Psicoterapia clínica para adolescentes, adultos e idosos que querem compreender o que vivem, cuidar das emoções e do corpo e alcançar mudanças concretas, com escuta cuidadosa e objetivos claros.",
   primary: "Começar meu processo",
   secondary: "Como funciona",
-  scrollCue: "O que o seu corpo tenta te dizer?",
+  scrollCue: "O que você tem carregado sozinho?",
   cards: [
     { icon: "body", title: "Corpo e sistema nervoso", text: "Entenda como o seu corpo reage ao estresse.", slug: "corpo-e-sistema-nervoso" },
     { icon: "wave", title: "Ansiedade e burnout", text: "Mais calma para viver o que importa.", slug: "ansiedade-e-estresse" },
@@ -104,15 +104,15 @@ export const mirror = {
   eyebrow: { number: "01", label: "Talvez seja com você" },
   title: "Talvez você se reconheça *em algumas destas frases.*",
   lines: [
-    "Você já entendeu o que sente. Mas o corpo continua em alerta.",
+    "Você já tentou entender o que sente, mas parece faltar algo para mudar de verdade.",
     "O cansaço é constante, e mesmo assim desligar parece impossível.",
-    "A ansiedade aparece no peito, no estômago, na garganta, antes mesmo do pensamento.",
-    "Falar dos problemas ajuda, mas parece faltar algo para mudar de verdade.",
-    "O que começou como alívio, no copo, no jogo, nas compras ou na comida, já pesa mais do que alivia.",
-    "Você quer mudanças reais e um espaço onde a sua história seja escutada, sem pressa e sem julgamento.",
+    "Os humores oscilam, e as relações ficam intensas e difíceis de sustentar.",
+    "A comida, as compras, o jogo ou a bebida viraram o jeito de aliviar o dia.",
+    "O corpo reage antes do pensamento, e certas lembranças ainda pesam.",
+    "Você quer um espaço onde a sua história seja escutada, sem pressa e sem julgamento.",
   ],
   closing:
-    "Nada disso é fraqueza. O corpo aprende a se proteger, e também pode aprender a se regular, com acompanhamento e no seu ritmo.",
+    "Nada disso é fraqueza. Cada sintoma tem uma história, e pode ser compreendido e cuidado, com acompanhamento e no seu ritmo.",
   cta: "Quero conversar sobre isso",
 };
 
@@ -122,9 +122,9 @@ export const mirror = {
 export const manifesto = {
   label: "Manifesto",
   author: "JOANA SCHULTZ",
-  text: "Mente e corpo contam a mesma história. Escutar os dois é o que abre espaço para mudar.",
+  text: "Cada pessoa é única. Escutar a sua história, e o sentido que ela tem para você, abre espaço para mudar.",
   quote:
-    "Assim como o sistema nervoso aprende a se proteger, ele também pode aprender a se acalmar. A gente só precisa dar a ele um novo caminho.",
+    "Os sintomas não são só problemas a eliminar: dizem algo sobre a vida de quem os sente. Escutá-los abre caminho para novas escolhas.",
   values: ["Acolher", "Compreender", "Regular", "Transformar"],
 };
 
@@ -163,41 +163,6 @@ export const themesIntro = {
 
 export const themes: Theme[] = [
   {
-    slug: "corpo-e-sistema-nervoso",
-    icon: "body",
-    label: "Corpo e sistema nervoso",
-    title: "Por que o corpo reage *antes de eu conseguir pensar?*",
-    text: "Compreender como o seu sistema nervoso responde ao estresse e às experiências difíceis, e trabalhar essa resposta também pelo corpo, além da conversa.",
-    cta: "Conversar sobre isso",
-    page: {
-      h1a: "O corpo reage primeiro.",
-      h1b: "E a cabeça tenta alcançar.",
-      intro:
-        "Taquicardia, aperto no peito, tensão nos ombros, sono leve. Muitas vezes o corpo responde a algo que a mente já superou, ou ainda não conseguiu nomear. Na terapia, esse caminho pode ser olhado com cuidado, no seu ritmo.",
-      recognize: [
-        "Seu corpo parece estar sempre em alerta, mesmo quando está tudo bem.",
-        "Você sente a emoção no corpo antes de conseguir explicá-la.",
-        "Já tentou relaxar e não conseguiu desligar.",
-        "Conversar ajuda, mas algo no corpo continua igual.",
-      ],
-      paths: [
-        { title: "Compreender o sistema nervoso", text: "Explicações simples sobre como o corpo responde ao estresse, para que as reações façam sentido." },
-        { title: "Trabalhar também pelo corpo", text: "Recursos que envolvem sensações, respiração e atenção ao corpo, de forma gradual e segura." },
-        { title: "Levar para o dia a dia", text: "Exercícios curtos que você pratica fora da sessão, para sustentar o que foi construído." },
-      ],
-      approach: [
-        "Meu trabalho une a escuta da psicoterapia a uma abordagem corporal, que considera o papel do sistema nervoso na forma como sentimos e reagimos.", // TODO confirmar nome da abordagem (Somatic Experiencing)
-        "Vamos no ritmo do seu corpo: nada é forçado, e você decide o quanto aprofundar em cada momento.",
-      ],
-      faq: [
-        { q: "Preciso entender de neurociência?", a: "Não. Eu explico de forma simples e prática, e você leva só o que for útil para o seu dia a dia." },
-        { q: "É só conversa ou tem exercícios?", a: "Os dois. Há espaço para conversar e também para exercícios de regulação, que adaptamos ao seu momento." },
-        { q: "Funciona online?", a: "Sim. Muitos dos recursos funcionam bem por videochamada, com a mesma ética e o mesmo sigilo do presencial." },
-      ],
-      metaDescription: "Terapia que une escuta, corpo e sistema nervoso para quem sente o estresse no corpo. Online e presencial no Rio de Janeiro.",
-    },
-  },
-  {
     slug: "ansiedade-e-estresse",
     icon: "wave",
     label: "Ansiedade e burnout",
@@ -230,41 +195,6 @@ export const themes: Theme[] = [
         { q: "Posso começar online?", a: "Sim. A maior parte dos meus atendimentos particulares é online." },
       ],
       metaDescription: "Terapia para ansiedade e estresse, com foco em corpo, regulação e objetivos claros. Online e presencial no Rio de Janeiro.",
-    },
-  },
-  {
-    slug: "trauma-e-experiencias-dificeis",
-    icon: "shield",
-    label: "Trauma e experiências difíceis",
-    title: "E se o corpo ainda *guarda o que a mente já deixou para trás?*",
-    text: "Acompanhamento de experiências traumáticas e difíceis, com atenção ao corpo e ao ritmo de cada pessoa, a partir da psicotraumatologia.",
-    cta: "Conversar com cuidado",
-    page: {
-      h1a: "Algumas experiências",
-      h1b: "o corpo ainda lembra.",
-      intro:
-        "Certas vivências difíceis deixam marcas que não cabem em palavras: sobressaltos, pesadelos, bloqueios, a sensação de estar sempre em alerta. Na terapia, isso pode ser olhado com cuidado, no ritmo em que você se sentir seguro.",
-      recognize: [
-        "Lembranças difíceis voltam sem aviso e o corpo reage.",
-        "Você evita lugares, pessoas ou situações para não sentir.",
-        "Tem a sensação de estar sempre em alerta, mesmo em segurança.",
-        "Sente que algo ficou “preso” e as palavras não alcançam.",
-      ],
-      paths: [
-        { title: "Criar segurança primeiro", text: "Antes de qualquer aprofundamento, construímos recursos para você se sentir estável." },
-        { title: "Ir com gradualidade", text: "O trabalho acontece em pequenas doses, respeitando o que o seu corpo e a sua história suportam." },
-        { title: "Integrar a experiência", text: "Dar lugar ao que aconteceu, sem ser dominado por isso, e retomar escolhas." },
-      ],
-      approach: [
-        "Tenho formação em Psicotraumatologia e trabalho com psicoterapia corporal, incluindo recursos da Experiência Somática®, que considera o papel do sistema nervoso na resposta ao trauma.",
-        "Nada é forçado: você decide o quanto e quando aprofundar, e podemos pausar sempre que precisar.",
-      ],
-      faq: [
-        { q: "Preciso contar tudo o que aconteceu?", a: "Não. É possível trabalhar sem relatar todos os detalhes. Você conduz o que quer compartilhar e quando." },
-        { q: "Funciona online?", a: "Sim. Muitos recursos são adaptados ao atendimento por videochamada, com sigilo e cuidado." },
-        { q: "Quanto tempo leva?", a: "Não há prazo fixo nem promessa de tempo. Cada processo é único e vamos revisando o caminho juntos." },
-      ],
-      metaDescription: "Psicoterapia para trauma e experiências difíceis, com atenção ao corpo e ao sistema nervoso. Online e presencial no Rio de Janeiro.",
     },
   },
   {
@@ -303,11 +233,81 @@ export const themes: Theme[] = [
     },
   },
   {
+    slug: "transtornos-de-humor-e-personalidade",
+    icon: "lotus",
+    label: "Humor e personalidade",
+    title: "Quando as emoções *oscilam entre extremos?*",
+    text: "Acompanhamento de transtorno afetivo bipolar e de transtorno de personalidade borderline, com escuta cuidadosa, constância e sem rótulos que reduzam quem você é.",
+    cta: "Conversar sobre isso",
+    page: {
+      h1a: "Entre os altos e baixos,",
+      h1b: "existe uma pessoa inteira.",
+      intro:
+        "Viver com oscilações intensas de humor ou de emoção cansa quem sente e quem convive. A psicoterapia oferece um espaço constante, em que você pode compreender esses movimentos e construir mais estabilidade nas relações e na rotina.",
+      recognize: [
+        "Os humores mudam rápido e você se sente sem controle.",
+        "As relações são intensas e, muitas vezes, instáveis.",
+        "Há fases de muita energia e fases de grande esgotamento.",
+        "Você sente medo de ser abandonado ou mal compreendido.",
+      ],
+      paths: [
+        { title: "Constância e vínculo", text: "Um espaço regular e seguro, em que a relação terapêutica é a base do trabalho." },
+        { title: "Compreender os ciclos", text: "Reconhecer sinais, gatilhos e ritmos, para antecipar e cuidar das oscilações." },
+        { title: "Cuidar das relações", text: "Entender como você se vincula e construir formas mais estáveis de se relacionar." },
+      ],
+      approach: [
+        "Trabalho na psicologia clínica existencial-fenomenológica, que escuta a pessoa inteira e o sentido do que ela vive, sem reduzi-la a um diagnóstico.",
+        "A psicoterapia não substitui o acompanhamento psiquiátrico: quando necessário, o cuidado é feito em conjunto com o médico que acompanha você.",
+      ],
+      faq: [
+        { q: "Preciso estar com diagnóstico?", a: "Não. Você pode procurar a terapia mesmo sem diagnóstico fechado. O diagnóstico, quando necessário, é feito por avaliação cuidadosa." },
+        { q: "A terapia substitui a medicação?", a: "Não. A medicação é uma decisão médica. A psicoterapia caminha junto com esse acompanhamento." },
+        { q: "E se eu estiver em crise?", a: "Procure apoio imediato: o CVV atende 24 horas pelo 188, e o SAMU pelo 192." },
+      ],
+      metaDescription: "Psicoterapia para transtorno afetivo bipolar e transtorno de personalidade borderline, com escuta e constância. Online e presencial no Rio de Janeiro.",
+    },
+  },
+  {
+    slug: "transtornos-alimentares",
+    icon: "leaf",
+    label: "Transtornos alimentares",
+    title: "Quando a relação com a comida *virou um campo de batalha?*",
+    text: "Acompanhamento de transtornos alimentares e da compulsão alimentar, com acolhimento, sem culpa e sem foco apenas no peso.",
+    cta: "Conversar com sigilo",
+    page: {
+      h1a: "A comida também fala",
+      h1b: "de quem você é.",
+      intro:
+        "Restrição, episódios de compulsão, culpa e controle: a relação com a comida costuma carregar muito mais do que fome. Na terapia, você pode compreender o que sustenta esse padrão e construir uma relação mais tranquila com o corpo e com a alimentação.",
+      recognize: [
+        "Você come em excesso para aliviar emoções e depois sente culpa.",
+        "Controla a comida de forma rígida e vive em guerra com o corpo.",
+        "Pensa em comida, peso e corpo durante boa parte do dia.",
+        "Tem vergonha de pedir ajuda.",
+      ],
+      paths: [
+        { title: "Entender o que sustenta", text: "Reconhecer emoções, gatilhos e situações ligados aos episódios." },
+        { title: "Cuidar da relação com o corpo", text: "Trabalhar a imagem corporal e a forma de se tratar, sem julgamento." },
+        { title: "Construir outras formas de alívio", text: "Criar recursos para lidar com a tensão sem depender da comida." },
+      ],
+      approach: [
+        "Tenho experiência no acompanhamento de transtornos alimentares e compulsão alimentar, com uma escuta acolhedora e que respeita o seu ritmo.",
+        "Quando necessário, o cuidado é feito junto com médicos e nutricionistas, para que você seja cuidado de forma integral.",
+      ],
+      faq: [
+        { q: "Preciso estar muito mal para procurar ajuda?", a: "Não. Quanto antes você cuidar, melhor. Você pode procurar a terapia mesmo quando ainda sente que \"não é tão grave\"." },
+        { q: "A terapia fala de dieta?", a: "Não. O foco é a sua relação com a comida e com o corpo. Orientação nutricional é feita pelo profissional adequado." },
+        { q: "Meu caso é sigiloso?", a: "Sim. Tudo é protegido pelo sigilo profissional do Código de Ética da Psicologia." },
+      ],
+      metaDescription: "Psicoterapia para transtornos alimentares e compulsão alimentar, com acolhimento e sigilo. Online e presencial no Rio de Janeiro.",
+    },
+  },
+  {
     slug: "dependencias-e-compulsoes",
     icon: "wave",
     label: "Dependências e compulsões",
     title: "Quando o alívio *vira compulsão?*",
-    text: "Acompanhamento de dependências químicas e comportamentais, como álcool, jogo, compras compulsivas e compulsão alimentar, com acolhimento e sem julgamento.",
+    text: "Acompanhamento de dependências químicas e comportamentais, como álcool, transtorno do jogo e compras compulsivas, com acolhimento e sem julgamento.",
     cta: "Conversar com sigilo",
     page: {
       h1a: "Entender o que sustenta",
@@ -335,6 +335,76 @@ export const themes: Theme[] = [
         { q: "E se eu recair?", a: "Faz parte do processo de muita gente. Conversamos sobre o que aconteceu, sem julgamento, e seguimos." },
       ],
       metaDescription: "Psicoterapia para dependências e compulsões (álcool, jogo, compras, alimentar), com acolhimento e sigilo. Online e presencial.",
+    },
+  },
+  {
+    slug: "trauma-e-experiencias-dificeis",
+    icon: "shield",
+    label: "Trauma e experiências difíceis",
+    title: "E se o corpo ainda *guarda o que a mente já deixou para trás?*",
+    text: "Acompanhamento de experiências traumáticas e difíceis, com atenção ao corpo e ao ritmo de cada pessoa, a partir da psicotraumatologia.",
+    cta: "Conversar com cuidado",
+    page: {
+      h1a: "Algumas experiências",
+      h1b: "o corpo ainda lembra.",
+      intro:
+        "Certas vivências difíceis deixam marcas que não cabem em palavras: sobressaltos, pesadelos, bloqueios, a sensação de estar sempre em alerta. Na terapia, isso pode ser olhado com cuidado, no ritmo em que você se sentir seguro.",
+      recognize: [
+        "Lembranças difíceis voltam sem aviso e o corpo reage.",
+        "Você evita lugares, pessoas ou situações para não sentir.",
+        "Tem a sensação de estar sempre em alerta, mesmo em segurança.",
+        "Sente que algo ficou “preso” e as palavras não alcançam.",
+      ],
+      paths: [
+        { title: "Criar segurança primeiro", text: "Antes de qualquer aprofundamento, construímos recursos para você se sentir estável." },
+        { title: "Ir com gradualidade", text: "O trabalho acontece em pequenas doses, respeitando o que o seu corpo e a sua história suportam." },
+        { title: "Integrar a experiência", text: "Dar lugar ao que aconteceu, sem ser dominado por isso, e retomar escolhas." },
+      ],
+      approach: [
+        "Tenho formação em Psicotraumatologia e trabalho com psicoterapia corporal, incluindo recursos da Experiência Somática®, que considera o papel do sistema nervoso na resposta ao trauma.",
+        "Nada é forçado: você decide o quanto e quando aprofundar, e podemos pausar sempre que precisar.",
+      ],
+      faq: [
+        { q: "Preciso contar tudo o que aconteceu?", a: "Não. É possível trabalhar sem relatar todos os detalhes. Você conduz o que quer compartilhar e quando." },
+        { q: "Funciona online?", a: "Sim. Muitos recursos são adaptados ao atendimento por videochamada, com sigilo e cuidado." },
+        { q: "Quanto tempo leva?", a: "Não há prazo fixo nem promessa de tempo. Cada processo é único e vamos revisando o caminho juntos." },
+      ],
+      metaDescription: "Psicoterapia para trauma e experiências difíceis, com atenção ao corpo e ao sistema nervoso. Online e presencial no Rio de Janeiro.",
+    },
+  },
+  {
+    slug: "corpo-e-sistema-nervoso",
+    icon: "body",
+    label: "Corpo e sistema nervoso",
+    title: "Por que o corpo reage *antes de eu conseguir pensar?*",
+    text: "Compreender como o seu sistema nervoso responde ao estresse e às experiências difíceis, e trabalhar essa resposta também pelo corpo, além da conversa.",
+    cta: "Conversar sobre isso",
+    page: {
+      h1a: "O corpo reage primeiro.",
+      h1b: "E a cabeça tenta alcançar.",
+      intro:
+        "Taquicardia, aperto no peito, tensão nos ombros, sono leve. Muitas vezes o corpo responde a algo que a mente já superou, ou ainda não conseguiu nomear. Na terapia, esse caminho pode ser olhado com cuidado, no seu ritmo.",
+      recognize: [
+        "Seu corpo parece estar sempre em alerta, mesmo quando está tudo bem.",
+        "Você sente a emoção no corpo antes de conseguir explicá-la.",
+        "Já tentou relaxar e não conseguiu desligar.",
+        "Conversar ajuda, mas algo no corpo continua igual.",
+      ],
+      paths: [
+        { title: "Compreender o sistema nervoso", text: "Explicações simples sobre como o corpo responde ao estresse, para que as reações façam sentido." },
+        { title: "Trabalhar também pelo corpo", text: "Recursos que envolvem sensações, respiração e atenção ao corpo, de forma gradual e segura." },
+        { title: "Levar para o dia a dia", text: "Exercícios curtos que você pratica fora da sessão, para sustentar o que foi construído." },
+      ],
+      approach: [
+        "Meu trabalho une a escuta da psicoterapia a uma abordagem corporal, que considera o papel do sistema nervoso na forma como sentimos e reagimos.", // TODO confirmar nome da abordagem (Somatic Experiencing)
+        "Vamos no ritmo do seu corpo: nada é forçado, e você decide o quanto aprofundar em cada momento.",
+      ],
+      faq: [
+        { q: "Preciso entender de neurociência?", a: "Não. Eu explico de forma simples e prática, e você leva só o que for útil para o seu dia a dia." },
+        { q: "É só conversa ou tem exercícios?", a: "Os dois. Há espaço para conversar e também para exercícios de regulação, que adaptamos ao seu momento." },
+        { q: "Funciona online?", a: "Sim. Muitos dos recursos funcionam bem por videochamada, com a mesma ética e o mesmo sigilo do presencial." },
+      ],
+      metaDescription: "Terapia que une escuta, corpo e sistema nervoso para quem sente o estresse no corpo. Online e presencial no Rio de Janeiro.",
     },
   },
   {
@@ -382,15 +452,15 @@ export const about = {
   title: "Prazer, *eu sou a Joana.*",
   paragraphs: [
     "Há momentos em que o sofrimento emocional ultrapassa aquilo que conseguimos expressar em palavras e também se manifesta no corpo. Meu trabalho é acolher essa experiência de forma integral, respeitando a singularidade e a história de cada pessoa.",
-    "Sou psicóloga clínica e psicoterapeuta corporal, com mais de 20 anos de experiência. Tenho ampla experiência no acompanhamento de ansiedade, traumas, burnout, depressão e processos de luto, além de dependências comportamentais, como transtorno do jogo (ludopatia), compras compulsivas e compulsão alimentar.",
-    "Minha abordagem integra aspectos emocionais, relacionais e corporais, buscando compreender não apenas os sintomas, mas também os sentidos que eles assumem na história de cada paciente. Atendo adolescentes, adultos e idosos, presencialmente e online.",
+    "Sou psicóloga clínica, com mais de 20 anos de experiência e formação em Psicologia Clínica na abordagem Existencial-Fenomenológica, Psicotraumatologia, Saúde Materno-Infantil e Transtornos Adictivos. Minha abordagem integra aspectos emocionais, relacionais e corporais, buscando compreender também os sentidos que os sintomas assumem na história de cada pessoa.",
+    "Acompanho ansiedade, burnout, depressão, luto, trauma, transtorno afetivo bipolar, transtorno de personalidade borderline, transtornos alimentares, compulsão por compras, transtorno do jogo e dependências químicas, entre outras demandas. Atendo adolescentes, adultos e idosos, presencialmente e online.",
   ],
-  quote: "Escutar o corpo também é escutar a história. É isso que me move no consultório.",
+  quote: "Cada pessoa tem uma história que merece ser escutada. É isso que me move no consultório.",
   signature: "JOANA SCHULTZ · PSICÓLOGA",
   credentials: [
     { label: "Formação", value: "Psicologia Clínica Existencial-Fenomenológica, Psicotraumatologia, Saúde Materno-Infantil e Transtornos Adictivos" },
     { label: "Experiência", value: "Psicóloga clínica há mais de 20 anos" },
-    { label: "Abordagem", value: "Psicoterapia corporal e Experiência Somática®" },
+    { label: "Abordagem", value: "Existencial-Fenomenológica, com recursos corporais" },
     { label: "Registro profissional", value: clinic.registry, verify: true },
   ],
   sealText: `PSICÓLOGA CLÍNICA · ${clinic.registry} · PRESENCIAL E ONLINE · `,
@@ -472,8 +542,8 @@ export const faq = {
     { q: "Como o sigilo é garantido?", a: "Tudo o que é conversado na terapia é protegido pelo sigilo profissional previsto no Código de Ética da Psicologia. No online, as sessões acontecem em plataforma de videochamada segura." },
     { q: "Quanto custa? Atende por convênio?", a: "O atendimento é particular. Os valores e as formas de pagamento são informados pelo WhatsApp, de forma reservada. Se o seu plano de saúde oferece reembolso para psicoterapia, posso emitir os recibos necessários." },
     { q: "Preciso estar em crise para começar a terapia?", a: "Não. Muita gente procura a terapia justamente quando percebe algo se repetindo, quando o corpo dá sinais de cansaço ou quando quer prevenir. Cuidar de si não precisa esperar o limite." },
-    { q: "O que é psicoterapia corporal?", a: "É um trabalho que considera o papel do corpo e do sistema nervoso na forma como sentimos e reagimos. Além de conversar, usamos exercícios de atenção ao corpo e de autorregulação, incluindo recursos da Experiência Somática®. Explico tudo com calma e decidimos juntos o que faz sentido para você." },
-    { q: "Você atende dependências e compulsões?", a: "Sim. Tenho formação em Transtornos Adictivos e acompanho dependências químicas e comportamentais, como álcool, jogo, compras compulsivas e compulsão alimentar, com acolhimento, sigilo e sem julgamento. Você não precisa ter parado para começar." },
+    { q: "O que é a abordagem existencial-fenomenológica?", a: "É uma abordagem da psicologia clínica que busca compreender a pessoa na sua história, nas suas relações e no sentido que dá ao que vive, sem reduzi-la a um diagnóstico. No meu trabalho, ela se une a recursos corporais e à psicoeducação quando fazem sentido para você." },
+    { q: "Que demandas você acompanha?", a: "Ansiedade, burnout, depressão, luto, trauma, transtorno afetivo bipolar, transtorno de personalidade borderline, transtornos alimentares, compulsão por compras, transtorno do jogo e dependências químicas, entre outras. Se a sua dúvida for outra, me mande uma mensagem." },
     { q: "Quais faixas etárias você atende?", a: "Atendo adolescentes, adultos e idosos, presencialmente e online." },
     { q: "Quanto tempo dura o processo terapêutico?", a: "Não existe um prazo fixo, e eu não faço promessas de tempo. Cada processo é único: há quem venha por um período mais focado e quem prefira um acompanhamento mais longo. Vamos revisando o caminho juntos." },
     { q: "Onde fica o consultório?", a: `O atendimento presencial é em ${clinic.district}, no ${clinic.city}, sempre com hora marcada. Passo o endereço completo ao agendar.` }, // TODO endereço

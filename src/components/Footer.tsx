@@ -32,10 +32,10 @@ function BackToTop() {
         if (window.__lenis) window.__lenis.scrollTo(0, { duration: 2.4, onComplete: focusTop });
         else { window.scrollTo({ top: 0, behavior: reduced() ? "auto" : "smooth" }); window.setTimeout(focusTop, reduced() ? 0 : 900); }
       }}
-      className="group inline-flex min-h-11 items-center gap-3.5 rounded-full text-[0.9375rem] text-ivory/80 transition-colors duration-500 ease-[var(--ease-silk)] hover:text-ivory focus-visible:outline-gold-soft"
+      className="group inline-flex min-h-11 items-center gap-3.5 rounded-full text-[0.9375rem] text-text transition-colors duration-500 ease-[var(--ease-silk)] hover:text-wine focus-visible:outline-wine"
     >
       <span>Voltar ao topo</span>
-      <span aria-hidden className="grid size-11 place-items-center rounded-full border border-gold-soft/40 transition-colors duration-500 group-hover:border-gold-soft">
+      <span aria-hidden className="grid size-11 place-items-center rounded-full border border-bronze/40 transition-colors duration-500 group-hover:border-wine">
         <IconArrow className="size-4 -rotate-90" />
       </span>
     </button>
@@ -72,19 +72,19 @@ export function Footer() {
     return () => mm.revert();
   }, { scope: ref });
 
-  const colTitle = "mb-5 text-[0.75rem] font-medium uppercase tracking-[0.3em] text-gold-soft";
-  const colLink = "inline-block py-1 text-[0.98rem] lg:py-0.5 text-ivory/80 transition-colors duration-500 hover:text-ivory";
+  const colTitle = "mb-5 text-[0.75rem] font-medium uppercase tracking-[0.3em] text-bronze";
+  const colLink = "inline-block py-1 text-[0.98rem] lg:py-0.5 text-text transition-colors duration-500 hover:text-wine";
 
   return (
     <footer ref={ref} data-site-footer className="relative">
-      <div data-footer-panel data-theme="dark" className="grain relative overflow-hidden bg-wine-deep text-ivory">
-        <div aria-hidden className="pointer-events-none absolute -left-[10%] -top-[30%] size-[60rem] rounded-full bg-[radial-gradient(closest-side,rgba(98,140,112,0.28),transparent)]" />
+      <div data-footer-panel className="grain relative overflow-hidden bg-linen text-ink">
+        <div aria-hidden className="pointer-events-none absolute -left-[10%] -top-[30%] size-[60rem] rounded-full bg-[radial-gradient(closest-side,rgba(255,255,255,0.85),transparent)]" />
         <FitBox className="container-site relative pb-10 pt-20 sm:pt-24 lg:pb-[clamp(1rem,3svh,2rem)] lg:pt-[clamp(1.75rem,6svh,4rem)]">
-          <div className="flex flex-col gap-10 border-b border-gold-soft/20 pb-14 sm:flex-row sm:items-end sm:justify-between lg:pb-[clamp(1rem,3.4svh,2.5rem)]">
-            <p className="font-display text-[clamp(2.2rem,4.4vw,3.75rem)] leading-[1.04] text-ivory lg:text-[clamp(1.7rem,min(3.6vw,5.4svh),3.25rem)]">
-              {footer.tagline.split(/\*(.+?)\*/g).map((p, i) => (i % 2 ? <em key={i} className="italic text-gold-soft">{p}</em> : <span key={i}>{p}</span>))}
+          <div className="flex flex-col gap-10 border-b border-bronze/20 pb-14 sm:flex-row sm:items-end sm:justify-between lg:pb-[clamp(1rem,3.4svh,2.5rem)]">
+            <p className="font-display text-[clamp(2.2rem,4.4vw,3.75rem)] leading-[1.04] text-ink lg:text-[clamp(1.7rem,min(3.6vw,5.4svh),3.25rem)]">
+              {footer.tagline.split(/\*(.+?)\*/g).map((p, i) => (i % 2 ? <em key={i} className="italic text-wine">{p}</em> : <span key={i}>{p}</span>))}
             </p>
-            <WhatsAppButton message={messages.header} source="rodape" variant="light" size="lg">Agendar conversa</WhatsAppButton>
+            <WhatsAppButton message={messages.header} source="rodape" variant="primary" size="lg">Agendar conversa</WhatsAppButton>
           </div>
 
           <div className="grid gap-12 py-14 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:py-[clamp(0.9rem,3svh,2rem)]">
@@ -102,15 +102,15 @@ export function Footer() {
             </nav>
             <div className="lg:col-span-3 xl:col-span-4">
               <h2 className={colTitle}>Contato</h2>
-              <ul className="space-y-3 text-[0.98rem] text-ivory/80">
-                <li><a href={`https://wa.me/${clinic.whatsappNumber}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2.5 transition-colors hover:text-ivory"><IconWhats className="size-5 text-gold-soft" />WhatsApp {clinic.phoneDisplay}</a></li>
+              <ul className="space-y-3 text-[0.98rem] text-text">
+                <li><a href={`https://wa.me/${clinic.whatsappNumber}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2.5 transition-colors hover:text-wine"><IconWhats className="size-5 text-bronze" />WhatsApp {clinic.phoneDisplay}</a></li>
                 <li>{clinic.address.street ? `${clinic.address.street} · ` : ""}{clinic.district} · {clinic.city}/{clinic.state}</li>
                 {clinic.hours.summary && <li>{clinic.hours.summary}</li>}
               </ul>
             </div>
             <div className="lg:col-span-3 xl:col-span-3">
               <h2 className={colTitle}>Atendimento</h2>
-              <ul className="space-y-2 text-[0.98rem] text-ivory/80">
+              <ul className="space-y-2 text-[0.98rem] text-text">
                 {footer.attend.map((a) => (<li key={a}>{a}</li>))}
               </ul>
             </div>
@@ -118,26 +118,26 @@ export function Footer() {
 
           {/* nome gigante */}
           <div data-wordmark aria-hidden className="relative select-none py-6 lg:py-[clamp(0.25rem,1.2svh,1rem)]">
-            <div className="flex items-center justify-center gap-4 text-gold-soft">
-              <span data-wm-line className="h-px w-[18%] origin-right bg-gold-soft/40" />
-              <span data-wm-dot className="size-1.5 rounded-full bg-gold-soft" />
+            <div className="flex items-center justify-center gap-4 text-bronze">
+              <span data-wm-line className="h-px w-[18%] origin-right bg-bronze/40" />
+              <span data-wm-dot className="size-1.5 rounded-full bg-bronze" />
               <Lotus className="h-10 w-auto sm:h-12" strokeWidth={2} />
-              <span data-wm-dot className="size-1.5 rounded-full bg-gold-soft" />
-              <span data-wm-line className="h-px w-[18%] origin-left bg-gold-soft/40" />
+              <span data-wm-dot className="size-1.5 rounded-full bg-bronze" />
+              <span data-wm-line className="h-px w-[18%] origin-left bg-bronze/40" />
             </div>
-            <div className="mt-4 flex justify-center overflow-hidden whitespace-pre font-display text-[clamp(1.6rem,min(7.4vw,10svh),6.5rem)] uppercase leading-[1.05] tracking-[0.12em] text-ivory/20">
+            <div className="mt-4 flex justify-center overflow-hidden whitespace-pre font-display text-[clamp(1.6rem,min(7.4vw,10svh),6.5rem)] uppercase leading-[1.05] tracking-[0.12em] text-wine/15">
               {letters.map((c, i) => (<span key={i} className="inline-block overflow-hidden"><span data-wm-char className="inline-block">{c === " " ? " " : c}</span></span>))}
             </div>
           </div>
 
-          <p className="mt-8 text-center text-[0.9rem] text-ivory/70 lg:mt-[clamp(0.4rem,1.4svh,1.25rem)]">{footer.emergency}</p>
+          <p className="mt-8 text-center text-[0.9rem] text-text lg:mt-[clamp(0.4rem,1.4svh,1.25rem)]">{footer.emergency}</p>
 
-          <div className="mt-10 flex flex-col gap-6 border-t border-gold-soft/20 pt-8 lg:mt-[clamp(0.6rem,2svh,1.75rem)] lg:pt-[clamp(0.6rem,2svh,1.5rem)] sm:flex-row sm:items-center sm:justify-between">
-            <div className="space-y-1.5 text-[0.9rem] text-ivory/70">
+          <div className="mt-10 flex flex-col gap-6 border-t border-bronze/20 pt-8 lg:mt-[clamp(0.6rem,2svh,1.75rem)] lg:pt-[clamp(0.6rem,2svh,1.5rem)] sm:flex-row sm:items-center sm:justify-between">
+            <div className="space-y-1.5 text-[0.9rem] text-text">
               <p>{clinic.role} {clinic.fullName} · {clinic.registry}</p>
               <p className="flex flex-wrap gap-x-5 gap-y-1">
-                <a href={clinic.registryVerifyUrl} target="_blank" rel="noopener noreferrer" className="underline decoration-gold-soft/40 underline-offset-4 hover:text-ivory">Verificar registro no CFP<span className="sr-only"> (abre em nova aba)</span></a>
-                <Link to="/privacidade" className="underline decoration-gold-soft/40 underline-offset-4 hover:text-ivory">Política de privacidade</Link>
+                <a href={clinic.registryVerifyUrl} target="_blank" rel="noopener noreferrer" className="underline decoration-bronze/40 underline-offset-4 hover:text-wine">Verificar registro no CFP<span className="sr-only"> (abre em nova aba)</span></a>
+                <Link to="/privacidade" className="underline decoration-bronze/40 underline-offset-4 hover:text-wine">Política de privacidade</Link>
                 <span>© {clinic.displayName} · {year}</span>
               </p>
             </div>
