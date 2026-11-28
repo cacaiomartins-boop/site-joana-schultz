@@ -4,7 +4,7 @@
  * Texto entre *asteriscos* vira itálico colorido nos títulos.
  */
 
-const WHATSAPP_NUMBER = "5521900000000"; // TODO: número real da Joana (DDD + número, com 55)
+const WHATSAPP_NUMBER = "5521981057372";
 
 export const clinic = {
   url: "https://TODO-dominio.com.br", // TODO: domínio da Joana (o irmão dela registrou; descobrir a plataforma)
@@ -16,7 +16,7 @@ export const clinic = {
   registry: "CRP 05/35035",
   registryVerifyUrl: "https://cadastro.cfp.org.br/",
   whatsappNumber: WHATSAPP_NUMBER,
-  phoneDisplay: "(21) 90000-0000", // TODO
+  phoneDisplay: "(21) 98105-7372",
   city: "Rio de Janeiro",
   state: "RJ",
   district: "Flamengo", // endereço provisório (clínica onde atende); trocar quando fechar a sala
