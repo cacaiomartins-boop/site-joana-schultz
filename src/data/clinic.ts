@@ -13,19 +13,19 @@ export const clinic = {
   firstName: "Joana",
   role: "Psicóloga",
   headline: "Psicóloga Clínica | Psicoterapeuta Corporal",
-  registry: "CRP 05/00000", // TODO: número do CRP-05 (Rio de Janeiro)
+  registry: "CRP 05/35035",
   registryVerifyUrl: "https://cadastro.cfp.org.br/",
   whatsappNumber: WHATSAPP_NUMBER,
   phoneDisplay: "(21) 90000-0000", // TODO
   city: "Rio de Janeiro",
   state: "RJ",
-  district: "Botafogo", // TODO: confirmar bairro quando ela fechar a sala
+  district: "Flamengo", // endereço provisório (clínica onde atende); trocar quando fechar a sala
   address: {
-    street: "", // TODO: rua e número (deixe vazio e o site mostra só bairro e cidade)
-    complement: "",
+    street: "Rua Barão do Flamengo, 22",
+    complement: "Sala 301",
     zip: "",
-    lat: -22.9519, // TODO: coordenadas exatas do consultório (centro de Botafogo por enquanto)
-    lng: -43.1826,
+    lat: -22.9318, // aproximado: Rua Barão do Flamengo, Flamengo
+    lng: -43.1765,
     reference: "",
   },
   hours: {
@@ -44,8 +44,8 @@ export const clinic = {
 };
 
 export const mapsLinks = {
-  embed: `https://www.google.com/maps?q=${clinic.address.lat},${clinic.address.lng}&output=embed`,
-  directions: `https://www.google.com/maps/dir/?api=1&destination=${clinic.address.lat},${clinic.address.lng}`,
+  embed: `https://www.google.com/maps?q=${encodeURIComponent(`${clinic.address.street}, ${clinic.district}, ${clinic.city} - ${clinic.state}`)}&output=embed`,
+  directions: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${clinic.address.street}, ${clinic.district}, ${clinic.city} - ${clinic.state}`)}`,
   waze: `https://waze.com/ul?ll=${clinic.address.lat},${clinic.address.lng}&navigate=yes`,
 };
 
@@ -492,7 +492,7 @@ export const office = {
   title: `Um espaço de cuidado no ${clinic.city}, *ou onde você estiver.*`,
   presencial: {
     title: `Atendimento em ${clinic.district}`,
-    text: `Atendimento presencial com hora marcada, em ${clinic.district}, no ${clinic.city}, em um ambiente tranquilo e acolhedor. O endereço completo é informado ao agendar.`, // TODO confirmar sala/endereço
+    text: `Atendimento presencial com hora marcada, em ${clinic.district}, no ${clinic.city}, em um ambiente tranquilo e acolhedor.`, // TODO confirmar sala/endereço
     features: ["Atendimento com hora marcada", "Perto de transporte público"], // TODO confirmar o que é verdadeiro
     cta: "Agendar presencial",
     seal: `COMO CHEGAR · ${clinic.district.toUpperCase()} · ${clinic.city.toUpperCase()} · `,
@@ -546,7 +546,7 @@ export const faq = {
     { q: "Que demandas você acompanha?", a: "Ansiedade, burnout, depressão, luto, trauma, transtorno afetivo bipolar, transtorno de personalidade borderline, transtornos alimentares, compulsão por compras, transtorno do jogo e dependências químicas, entre outras. Se a sua dúvida for outra, me mande uma mensagem." },
     { q: "Quais faixas etárias você atende?", a: "Atendo adolescentes, adultos e idosos, presencialmente e online." },
     { q: "Quanto tempo dura o processo terapêutico?", a: "Não existe um prazo fixo, e eu não faço promessas de tempo. Cada processo é único: há quem venha por um período mais focado e quem prefira um acompanhamento mais longo. Vamos revisando o caminho juntos." },
-    { q: "Onde fica o consultório?", a: `O atendimento presencial é em ${clinic.district}, no ${clinic.city}, sempre com hora marcada. Passo o endereço completo ao agendar.` }, // TODO endereço
+    { q: "Onde fica o consultório?", a: `O atendimento presencial é em ${clinic.district}, no ${clinic.city}, sempre com hora marcada. O endereço é Rua Barão do Flamengo, 22, sala 301.` }, // TODO endereço
   ],
 };
 
@@ -567,7 +567,7 @@ export const contact = {
 export const footer = {
   tagline: "Mais consciência. *Mais calma. Mais você.*",
   emergency: "Em situação de emergência, ligue 188 (CVV) ou 192 (SAMU).",
-  attend: ["Presencial em Botafogo (Rio de Janeiro)", "Online para todo o Brasil"],
+  attend: ["Presencial no Flamengo (Rio de Janeiro)", "Online para todo o Brasil"],
 };
 
 export const privacyText = [

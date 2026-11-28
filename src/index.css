@@ -2,10 +2,10 @@
 
 @theme {
   --color-ivory: #fbfcf9;
-  --color-cream: #f4f7f1;
-  --color-linen: #e9f0e6;
-  --color-sand: #d6e2d2;
-  --color-blush: #f0e2e3;
+  --color-cream: #fcfdfb;
+  --color-linen: #f5f9f3;
+  --color-sand: #e8f0e5;
+  --color-blush: #f9f1f2;
   --color-gold: #7c9f88;
   --color-gold-soft: #c4d8c8;
   --color-bronze: #4b6d59;
@@ -14,7 +14,7 @@
   --color-wine: #702a37;
   --color-wine-deep: #4f1d27;
   --color-sage: #4d6b57;
-  --color-sage-soft: #cfdccf;
+  --color-sage-soft: #e3ece0;
   --color-forest: #2f4a3c;
   --color-forest-deep: #22372b;
   --color-ink: #1f2622;
