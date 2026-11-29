@@ -13,7 +13,7 @@ function Callback() {
   const [per, setPer] = useState("");
   const [err, setErr] = useState(false);
   const input = useRef<HTMLInputElement>(null);
-  const chip = (on: boolean) => `rounded-full border px-4 py-2 text-[0.92rem] lg:py-1.5 transition-colors duration-500 ${on ? "border-wine bg-wine text-ink" : "border-bronze/35 text-text hover:border-wine"}`;
+  const chip = (on: boolean) => `rounded-full border px-4 py-2 text-[0.92rem] lg:py-1.5 transition-colors duration-500 ${on ? "border-wine bg-wine text-ivory" : "border-bronze/35 text-text hover:border-wine"}`;
   const submit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
@@ -48,7 +48,7 @@ function Callback() {
           <div className="mt-2 flex flex-wrap gap-2.5">{periods.map((f) => (<button key={f.v} type="button" aria-pressed={per === f.v} onClick={() => setPer(per === f.v ? "" : f.v)} className={chip(per === f.v)}>{f.l}</button>))}</div>
         </fieldset>
         <div aria-hidden className="absolute -left-[9999px]"><label>Deixe este campo em branco<input name="site" tabIndex={-1} autoComplete="off" /></label></div>
-        <button type="submit" className="inline-flex h-14 lg:h-12 w-full items-center justify-center gap-3 rounded-full bg-wine px-7 text-[1.02rem] font-medium text-ink shadow-wine transition-colors duration-500 hover:bg-wine-deep">Abrir mensagem no WhatsApp<span className="sr-only"> (abre em nova aba)</span></button>
+        <button type="submit" className="inline-flex h-14 lg:h-12 w-full items-center justify-center gap-3 rounded-full bg-wine px-7 text-[1.02rem] font-medium text-ivory shadow-wine transition-colors duration-500 hover:bg-wine-deep">Abrir mensagem no WhatsApp<span className="sr-only"> (abre em nova aba)</span></button>
       </form>
       <p className="mt-5 text-[0.85rem] leading-snug text-text lg:mt-3 lg:text-[0.78rem]">{contact.callback.privacy} <Link to="/privacidade" className="underline underline-offset-4 hover:text-wine">Política de privacidade</Link></p>
     </div>
@@ -94,9 +94,9 @@ export function Contact() {
             <div data-cta-lotus aria-hidden className="w-24 text-bronze lg:w-[clamp(3.5rem,9svh,6rem)]"><Lotus withBase strokeWidth={1.6} className="h-auto w-full" /></div>
             <h2 className="mt-8 text-[clamp(2.3rem,4.4vw,4.25rem)] leading-[1.02] !text-ink lg:mt-[clamp(0.75rem,2.4svh,2rem)] lg:!text-[clamp(2rem,min(3.8vw,6.4svh),3.6rem)]">{rich(contact.title)}</h2>
             <p className="mt-6 max-w-[32rem] text-[1.0625rem] leading-[1.75] text-text lg:text-[clamp(0.88rem,2.05svh,1rem)] lg:leading-[1.55]">{contact.text}</p>
-            <div className="mt-9 lg:mt-[clamp(0.9rem,2.6svh,2rem)] flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+            <div className="mt-9 lg:mt-[clamp(0.9rem,2.6svh,2rem)] flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-3">
               <WhatsAppButton message={messages.general} source="contato" variant="primary" size="lg">{contact.button}</WhatsAppButton>
-              <p className="text-[0.95rem] text-text">WhatsApp {clinic.phoneDisplay}{clinic.hours.short && <><br />{clinic.hours.short}</>}</p>
+              <p className="whitespace-nowrap text-[0.95rem] text-text">WhatsApp {clinic.phoneDisplay}{clinic.hours.short && <><br />{clinic.hours.short}</>}</p>
             </div>
           </div>
           <div className="lg:col-span-6 xl:col-span-5 xl:col-start-8"><Callback /></div>

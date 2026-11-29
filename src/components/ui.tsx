@@ -271,7 +271,7 @@ export function WhatsAppButton({ message, source, children, variant = "primary",
       rel="noopener noreferrer"
       data-whatsapp={source}
       onClick={() => track(source)}
-      className={`group relative inline-flex items-center justify-center gap-3 rounded-full font-sans font-medium tracking-[0.01em] transition-[background-color,color,border-color,box-shadow] duration-500 ease-[var(--ease-silk)] ${sizing} ${VARIANTS[variant]} ${className}`}
+      className={`group relative inline-flex items-center justify-center gap-3 whitespace-nowrap rounded-full font-sans font-medium tracking-[0.01em] transition-[background-color,color,border-color,box-shadow] duration-500 ease-[var(--ease-silk)] ${sizing} ${VARIANTS[variant]} ${className}`}
     >
       {icon === "whatsapp" && <IconWhats className="size-[1.15em] shrink-0" />}
       <span>{children}</span>

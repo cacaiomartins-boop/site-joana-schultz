@@ -62,7 +62,7 @@ export function Psychoeducation() {
                 <button type="button" onClick={(e) => { lastFocus.current = e.currentTarget; setOpen(i); }} className="group block w-full text-left" aria-label={`Ampliar: ${c.title}`}>
                   <div data-pe-frame className="relative aspect-[3/2] overflow-hidden rounded-[1.25rem] bg-ivory shadow-card">
                     <div data-pe-inner className="absolute inset-0"><img src={c.src} alt={c.alt} loading="lazy" className="size-full object-cover transition-transform duration-[1200ms] ease-[var(--ease-silk)] group-hover:scale-[1.03]" /></div>
-                    <span aria-hidden className="absolute bottom-3 right-3 rounded-full bg-wine-deep/85 px-3.5 py-1.5 text-[0.75rem] font-medium uppercase tracking-[0.2em] text-ink opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100">Ampliar</span>
+                    <span aria-hidden className="absolute bottom-3 right-3 rounded-full bg-wine-deep/85 px-3.5 py-1.5 text-[0.75rem] font-medium uppercase tracking-[0.2em] text-ivory opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100">Ampliar</span>
                   </div>
                   <p className="mt-3 text-[0.7rem] font-medium uppercase tracking-[0.26em] text-bronze">{c.tag}</p>
                   <h3 className="mt-1 font-display text-[1.45rem] font-medium leading-[1.1] !text-ink lg:text-[clamp(1.15rem,2.9svh,1.4rem)]">{c.title}</h3>
