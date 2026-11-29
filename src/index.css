@@ -8,8 +8,8 @@
   --color-blush: #f9f1f2;
   --color-gold: #7c9f88;
   --color-gold-soft: #c4d8c8;
-  --color-bronze: #4b6d59;
-  --color-bronze-deep: #2f4a3c;
+  --color-bronze: #34523f;
+  --color-bronze-deep: #22392b;
   /* paleta: vinho + verde, tons suaves */
   --color-wine: #702a37;
   --color-wine-deep: #4f1d27;
@@ -17,9 +17,9 @@
   --color-sage-soft: #e3ece0;
   --color-forest: #2f4a3c;
   --color-forest-deep: #22372b;
-  --color-ink: #1f2622;
-  --color-text: #3a4540;
-  --color-muted: #66736b;
+  --color-ink: #111713;
+  --color-text: #202b25;
+  --color-muted: #3d4b43;
   --font-sans: "Jost", system-ui, sans-serif;
   --font-display: "Cormorant Garamond", Georgia, serif;
   --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
