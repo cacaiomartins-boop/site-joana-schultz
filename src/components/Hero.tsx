@@ -153,7 +153,7 @@ export function Hero() {
         <GhostLotus className="-right-[12%] bottom-[-8%] w-[38rem]" />
       </div>
 
-      <div className="container-site relative grid flex-1 grid-cols-1 lg:grid-cols-2 lg:grid-rows-[1fr_auto] lg:gap-x-10">
+      <div className="container-site relative grid flex-1 grid-cols-1 lg:grid-cols-[1.35fr_1fr] lg:grid-rows-[1fr_auto] lg:gap-x-6">
         {/* ---------- texto ---------- */}
         <div data-hero-text className="relative lg:col-start-1 lg:row-start-1 lg:self-center">
           <p data-hero-eyebrow data-reveal className="flex flex-wrap items-center gap-x-3 gap-y-2 font-sans text-[0.72rem] font-medium uppercase tracking-[0.3em] text-bronze sm:text-[0.75rem]">
@@ -167,7 +167,7 @@ export function Hero() {
           </p>
 
           <div className="relative mt-6 sm:mt-8 lg:mt-[clamp(1.25rem,3.6svh,2rem)]">
-            <h1 id="hero-title" data-hero-title data-reveal className="max-w-[7em] font-display text-[clamp(2.6rem,11.5vw,4.25rem)] font-medium leading-[0.98] tracking-[-0.015em] text-ink lg:text-[clamp(2.2rem,min(5vw,7.6svh),5.25rem)]">
+            <h1 id="hero-title" data-hero-title data-reveal className="max-w-[7em] font-display text-[clamp(2.6rem,11.5vw,4.25rem)] font-medium leading-[0.98] tracking-[-0.015em] text-ink lg:max-w-none lg:text-[clamp(2.1rem,min(3.7vw,7.6svh),3.25rem)]">
               {rich(hero.title)}
             </h1>
             <svg data-hero-underline aria-hidden viewBox="0 0 400 26" preserveAspectRatio="none" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" className="pointer-events-none invisible absolute left-0 top-0 h-4 w-40 overflow-visible text-bronze">
@@ -176,7 +176,7 @@ export function Hero() {
             </svg>
           </div>
 
-          <p data-hero-sub data-reveal className="mt-6 max-w-[30rem] text-[1.0625rem] leading-[1.7] text-text sm:mt-8 sm:text-[1.15rem] lg:mt-[clamp(0.75rem,2.6svh,2rem)] lg:text-[clamp(0.95rem,2.3svh,1.15rem)] lg:leading-[1.6]">{hero.subtitle}</p>
+          <p data-hero-sub data-reveal className="mt-6 max-w-[30rem] lg:max-w-[37rem] text-[1.0625rem] leading-[1.7] text-text sm:mt-8 sm:text-[1.15rem] lg:mt-[clamp(0.75rem,2.6svh,2rem)] lg:text-[clamp(0.95rem,2.3svh,1.15rem)] lg:leading-[1.6]">{hero.subtitle}</p>
 
           <div data-hero-ctas className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6 lg:mt-[clamp(1.25rem,3.6svh,2.25rem)]">
             <WhatsAppButton message={messages.general} source="hero" size="lg" icon="arrow" className="w-full sm:w-auto">{hero.primary}</WhatsAppButton>
