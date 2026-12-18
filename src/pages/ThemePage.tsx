@@ -77,7 +77,7 @@ export function ThemePage() {
         <FitBox className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <Eyebrow label="Minha abordagem" />
-            <SplitHeading as="h2" className="mt-7 text-[clamp(2.2rem,3.8vw,3.5rem)] leading-[1.04]"><span id="abordagem">Como eu <em className="italic text-wine">trabalho esse tema.</em></span></SplitHeading>
+            <SplitHeading as="h2" className="mt-7 text-[clamp(2.2rem,3.8vw,3.5rem)] leading-[1.04]"><span id="abordagem">Como conduzo <em className="italic text-wine">o processo terapêutico.</em></span></SplitHeading>
           </div>
           <Reveal className="space-y-5 text-[1.0625rem] leading-[1.75] text-text lg:col-span-7" stagger={0.1} y={24}>
             {p.approach.map((t, i) => (<p key={i} data-reveal-item>{t}</p>))}

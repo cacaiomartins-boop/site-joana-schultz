@@ -80,7 +80,7 @@ export const nav = [
 /* ------------------------------------------------------------------ */
 export const hero = {
   eyebrow: ["Psicologia clínica", "Existencial-fenomenológica", "Todas as idades"],
-  title: "Cada sintoma tem uma história *para ser escutada.*",
+  title: "Cada sintoma expressa algo *da história de quem o vivencia.*",
   subtitle:
     "Psicoterapia clínica para adolescentes, adultos e idosos que querem compreender o que vivem, cuidar das emoções e do corpo e alcançar mudanças concretas, com escuta cuidadosa e objetivos claros.",
   primary: "Começar meu processo",
@@ -108,11 +108,11 @@ export const mirror = {
     "O cansaço é constante, e mesmo assim desligar parece impossível.",
     "Os humores oscilam, e as relações ficam intensas e difíceis de sustentar.",
     "A comida, as compras, o jogo ou a bebida viraram o jeito de aliviar o dia.",
-    "O corpo reage antes do pensamento, e certas lembranças ainda pesam.",
-    "Você quer um espaço onde a sua história seja escutada, sem pressa e sem julgamento.",
+    "O corpo reage antes que a consciência compreenda. O passado reverbera no presente causando sofrimento.",
+    "Você busca um espaço de acolhimento, onde sua história possa ser escutada com sensibilidade, respeito e sem julgamentos.",
   ],
   closing:
-    "Nada disso é fraqueza. Cada sintoma tem uma história, e pode ser compreendido e cuidado, com acompanhamento e no seu ritmo.",
+    "A psicoterapia oferece um espaço para compreender o sofrimento, ressignificar experiências e construir novas possibilidades de viver.",
   cta: "Quero conversar sobre isso",
 };
 
@@ -122,10 +122,10 @@ export const mirror = {
 export const manifesto = {
   label: "Manifesto",
   author: "JOANA SCHULTZ",
-  text: "Cada pessoa é única. Escutar a sua história, e o sentido que ela tem para você, abre espaço para mudar.",
+  text: "Cada história é singular. Cada experiência deixa marcas na maneira como sentimos, nos relacionamos e habitamos o mundo.",
   quote:
-    "Os sintomas não são só problemas a eliminar: dizem algo sobre a vida de quem os sente. Escutá-los abre caminho para novas escolhas.",
-  values: ["Acolher", "Compreender", "Regular", "Transformar"],
+    "Para além do sintoma, existe uma pessoa, uma história e uma experiência de sofrimento que merece ser acolhida e compreendida. A psicoterapia abre espaço para novos sentidos e possibilidades de existir.",
+  values: ["Acolher", "Compreender", "Ressignificar", "Transformar"],
 };
 
 /* ------------------------------------------------------------------ */
@@ -152,8 +152,8 @@ export type Theme = {
 
 export const themesIntro = {
   eyebrow: { number: "02", label: "Como posso ajudar" },
-  title: "Um espaço para compreender o que se repete *e construir outros caminhos.*",
-  text: "Cada história é única, por isso o processo é sob medida. Estes são alguns dos temas com que trabalho, no consultório e online:",
+  title: "Um espaço para compreender o sofrimento, *ressignificar experiências e construir novas possibilidades de viver.*",
+  text: "O processo psicoterapêutico é individualizado, respeitando a singularidade, as necessidades e o momento de vida de cada pessoa. Conheça algumas das demandas que acolho nos atendimentos presenciais e online.",
   more: {
     title: "Não encontrou o seu tema aqui?",
     text: "Não precisa explicar tudo por mensagem. Me mande um oi e vemos juntos o melhor caminho.",
@@ -166,14 +166,14 @@ export const themes: Theme[] = [
     slug: "ansiedade-e-estresse",
     icon: "wave",
     label: "Ansiedade e burnout",
-    title: "E se a ansiedade estiver *no corpo antes de estar na cabeça?*",
-    text: "Reconhecer o que dispara a ansiedade, o estresse e o esgotamento (burnout) e construir, aos poucos, um ritmo mais seu, com mais leveza para viver o que importa.",
+    title: "O corpo também *expressa aquilo que nos sobrecarrega.*",
+    text: "Reconhecer os fatores que desencadeiam e sustentam a ansiedade, o estresse e o esgotamento profissional. Desenvolver recursos de regulação emocional, estabelecer limites e construir formas mais saudáveis de lidar com as demandas da vida.",
     cta: "Conversar sobre isso",
     page: {
-      h1a: "A ansiedade não pede desculpas.",
-      h1b: "Ela pede para ser entendida.",
+      h1a: "A ansiedade não precisa ser combatida.",
+      h1b: "Precisa ser compreendida e regulada.",
       intro:
-        "Pensamentos que não param, antecipação do pior, corpo tenso. A ansiedade cansa, e muita gente aprende a conviver com ela sem perceber o quanto pesa. É possível olhar para ela com mais clareza e menos medo.",
+        "Pensamentos acelerados, preocupação excessiva e dificuldade de relaxar. A psicoterapia oferece um espaço para compreender as origens da ansiedade, desenvolver recursos de regulação emocional e construir uma relação mais segura consigo e com o mundo.",
       recognize: [
         "Você sofre por antecipação com o que ainda nem aconteceu.",
         "O corpo acelera sem motivo aparente.",
@@ -181,13 +181,13 @@ export const themes: Theme[] = [
         "A rotina é puxada e você não lembra a última vez que desacelerou de verdade.",
       ],
       paths: [
-        { title: "Entender o que dispara", text: "Reconhecer situações, pensamentos e sinais do corpo que alimentam a ansiedade." },
-        { title: "Ferramentas de regulação", text: "Exercícios práticos para baixar o alerta no momento em que ele aparece." },
-        { title: "Um ritmo mais seu", text: "Rever limites, rotina e exigências, para viver com menos tensão." },
+        { title: "Compreender a ansiedade", text: "Identificar os fatores que desencadeiam e mantêm a ansiedade, reconhecendo a relação entre pensamentos, emoções, experiências de vida e respostas corporais." },
+        { title: "Ferramentas de regulação", text: "Exercícios práticos que auxiliam na regulação do sistema nervoso, favorecendo a sensação de segurança e o equilíbrio emocional." },
+        { title: "Construção de novos caminhos", text: "Desenvolver recursos internos que favoreçam a autonomia, a flexibilidade emocional e a qualidade de vida." },
       ],
       approach: [
-        "Combino conversa, psicoeducação e exercícios de autorregulação. Você aprende o que acontece no seu corpo e ganha recursos para usar no dia a dia.",
-        "Trabalho com objetivos claros: definimos juntos o que você quer mudar e revisamos o caminho ao longo do processo.",
+        "Minha abordagem integra a escuta clínica, a psicoeducação e intervenções voltadas à regulação emocional e corporal, favorecendo a compreensão dos padrões de funcionamento e das respostas do organismo ao estresse.",
+        "O processo terapêutico é construído de forma colaborativa e individualizada, respeitando a história, as necessidades e o ritmo de cada pessoa. Buscamos desenvolver recursos internos que favoreçam a autonomia, a flexibilidade emocional e uma relação mais saudável consigo e com o mundo.",
       ],
       faq: [
         { q: "Em quanto tempo vou me sentir melhor?", a: "Não existe prazo fixo e eu não faço promessas de tempo. Cada processo é único; vamos revisando o caminho juntos." },
