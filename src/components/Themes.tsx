@@ -163,7 +163,7 @@ export function Themes() {
   };
 
   return (
-    <section ref={ref} id="como-ajudo" aria-labelledby="como-ajudo-title" className="help relative overflow-x-clip bg-cream py-24 sm:py-32 lg:py-40">
+    <section ref={ref} id="como-ajudo" aria-labelledby="como-ajudo-title" className="help relative overflow-x-clip bg-cream py-16 sm:py-24 lg:py-40">
       <GhostLotus className="-bottom-[16%] -right-[22%] w-[34rem] sm:w-[48rem] lg:-right-[10%] lg:w-[56rem]" />
       <div data-track className="help-track">
         <div className="container-site help-head-wrap">

@@ -26,7 +26,7 @@ export function Office() {
   const p = office.presencial, o = office.online;
   const addr = [clinic.address.street, clinic.address.complement].filter(Boolean).join(" · ");
   return (
-    <section id="consultorio" aria-labelledby="consultorio-titulo" className="fit-section relative overflow-x-clip bg-cream py-24 sm:py-32 lg:py-40">
+    <section id="consultorio" aria-labelledby="consultorio-titulo" className="fit-section relative overflow-x-clip bg-cream py-16 sm:py-24 lg:py-40">
       <FitBox className="container-site">
         <header className="max-w-[52rem]">
           <Eyebrow number={office.eyebrow.number} label={office.eyebrow.label} />

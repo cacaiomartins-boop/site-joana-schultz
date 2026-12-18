@@ -225,7 +225,7 @@ html.lenis, html.lenis body { height: auto; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 
 /* ---------- Encaixe na tela (desktop): cada seção cabe em 100svh ---------- */
-@media (min-width: 1024px) and (min-height: 640px) {
+@media (min-width: 1024px) and (min-height: 420px) {
   .fit-section {
     min-height: 100svh;
     display: flex;

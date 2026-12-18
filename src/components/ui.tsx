@@ -342,7 +342,7 @@ export function FitBox({ children, className = "", ...rest }: { children: ReactN
   useEffect(() => {
     const box = ref.current;
     if (!box) return;
-    const mq = window.matchMedia("(min-width: 1024px) and (min-height: 640px)");
+    const mq = window.matchMedia("(min-width: 1024px) and (min-height: 420px)");
     let deb = 0;
     let last = 1;
     const apply = () => {
@@ -361,7 +361,7 @@ export function FitBox({ children, className = "", ...rest }: { children: ReactN
             if (el === stop) break;
             el = el.parentElement;
           }
-          s = Math.max(0.7, Math.min(1, (window.innerHeight - chrome) / h));
+          s = Math.max(0.55, Math.min(1, (window.innerHeight - chrome) / h));
           if (s < 0.995) {
             box.style.transform = `scale(${s})`;
             box.style.transformOrigin = "50% 50%";

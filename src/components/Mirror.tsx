@@ -90,7 +90,7 @@ export function Mirror() {
   }, { scope: ref });
 
   return (
-    <section ref={ref} id="espelho" aria-labelledby="espelho-titulo" className="mirror relative overflow-clip bg-linen py-24 sm:py-32 lg:py-40">
+    <section ref={ref} id="espelho" aria-labelledby="espelho-titulo" className="mirror relative overflow-clip bg-linen py-16 sm:py-24 lg:py-40">
       <div className="container-site mirror-grid grid gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <Eyebrow number={mirror.eyebrow.number} label={mirror.eyebrow.label} />

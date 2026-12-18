@@ -81,7 +81,7 @@ function YearsStat() {
 
 export function About() {
   return (
-    <section id="sobre" aria-labelledby="sobre-titulo" className="fit-section relative overflow-x-clip bg-[linear-gradient(180deg,var(--color-ivory)_0%,var(--color-ivory)_30%,var(--color-cream)_100%)] py-24 sm:py-32 lg:py-40">
+    <section id="sobre" aria-labelledby="sobre-titulo" className="fit-section relative overflow-x-clip bg-[linear-gradient(180deg,var(--color-ivory)_0%,var(--color-ivory)_30%,var(--color-cream)_100%)] py-16 sm:py-24 lg:py-40">
       <GhostLotus className="-left-[14%] top-[6%] w-[38rem]" />
       <FitBox className="container-site relative grid gap-16 lg:grid-cols-12 lg:items-center lg:gap-12">
         <div className="relative mx-auto w-full max-w-[26rem] pb-16 lg:col-span-5 lg:mx-0 lg:max-w-[min(26rem,calc((100svh_-_15rem)*0.8))] lg:pb-8">

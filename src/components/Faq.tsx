@@ -58,7 +58,7 @@ export function FaqList({ items, compact = false }: { items: FaqItem[]; compact?
 
 export function Faq() {
   return (
-    <section id="duvidas" aria-labelledby="duvidas-titulo" className="fit-section relative overflow-clip bg-linen py-24 sm:py-32 lg:py-40">
+    <section id="duvidas" aria-labelledby="duvidas-titulo" className="fit-section relative overflow-clip bg-linen py-16 sm:py-24 lg:py-40">
       <FitBox className="container-site grid gap-10 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-3">
           <Eyebrow number={faq.eyebrow.number} label={faq.eyebrow.label} />

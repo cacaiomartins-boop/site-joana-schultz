@@ -24,12 +24,12 @@ export function ThemePage() {
               <li aria-current="page" className="text-ink">{theme.label}</li>
             </ol>
           </nav>
-          <div className="mt-10 max-w-[52rem]">
+          <div className="mt-10 max-w-[52rem] lg:mt-[clamp(1rem,4svh,2.5rem)]">
             <Eyebrow label={`Psicoterapia · ${theme.label}`} />
-            <SplitHeading as="h1" className="mt-7 text-[clamp(2.6rem,6vw,5rem)] leading-[1] tracking-[-0.015em] text-ink">
+            <SplitHeading as="h1" className="mt-7 text-[clamp(2.6rem,6vw,5rem)] leading-[1] tracking-[-0.015em] text-ink lg:text-[clamp(2.2rem,min(5vw,8.5svh),5rem)]">
               {p.h1a}<br /><em className="italic text-wine">{p.h1b}</em>
             </SplitHeading>
-            <Reveal className="mt-8" y={28}>
+            <Reveal className="mt-8 lg:mt-[clamp(1rem,3svh,2rem)]" y={28}>
               <p className="max-w-[40rem] text-[1.15rem] leading-[1.75] text-text">{p.intro}</p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
                 <WhatsAppButton message={messages.theme(theme.label.toLowerCase())} source={`pagina-${theme.slug}`} size="lg" icon="arrow">{theme.cta}</WhatsAppButton>
@@ -40,7 +40,7 @@ export function ThemePage() {
         </FitBox>
       </section>
 
-      <section aria-labelledby="reconhecer" className="fit-section bg-linen py-24 sm:py-28 lg:py-32">
+      <section aria-labelledby="reconhecer" className="fit-section bg-linen py-16 sm:py-24 lg:py-32">
         <FitBox className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <Eyebrow label="Talvez seja com você" />
@@ -57,7 +57,7 @@ export function ThemePage() {
         </FitBox>
       </section>
 
-      <section aria-labelledby="caminhos" className="fit-section bg-cream py-24 sm:py-28 lg:py-32">
+      <section aria-labelledby="caminhos" className="fit-section bg-cream py-16 sm:py-24 lg:py-32">
         <FitBox className="container-site">
           <Eyebrow label="Como a terapia ajuda" />
           <SplitHeading as="h2" className="mt-7 max-w-[40rem] text-[clamp(2.2rem,3.8vw,3.5rem)] leading-[1.04]"><span id="caminhos">Caminhos <em className="italic text-wine">possíveis, no seu ritmo.</em></span></SplitHeading>
@@ -73,7 +73,7 @@ export function ThemePage() {
         </FitBox>
       </section>
 
-      <section aria-labelledby="abordagem" className="fit-section bg-linen py-24 sm:py-28 lg:py-32">
+      <section aria-labelledby="abordagem" className="fit-section bg-linen py-16 sm:py-24 lg:py-32">
         <FitBox className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <Eyebrow label="Minha abordagem" />
@@ -85,7 +85,7 @@ export function ThemePage() {
         </FitBox>
       </section>
 
-      <section aria-labelledby="faq-tema" className="fit-section bg-cream py-24 sm:py-28 lg:py-32">
+      <section aria-labelledby="faq-tema" className="fit-section bg-cream py-16 sm:py-24 lg:py-32">
         <FitBox className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <Eyebrow label="Dúvidas sobre este tema" />
@@ -95,7 +95,7 @@ export function ThemePage() {
         </FitBox>
       </section>
 
-      <section aria-labelledby="outros" className="fit-section bg-linen py-24 sm:py-28 lg:py-32">
+      <section aria-labelledby="outros" className="fit-section bg-linen py-16 sm:py-24 lg:py-32">
         <FitBox className="container-site">
           <Eyebrow label="Outros temas" />
           <h2 id="outros" className="sr-only">Outros temas</h2>

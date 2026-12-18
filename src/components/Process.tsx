@@ -60,7 +60,7 @@ export function Process() {
   }, { scope: ref });
 
   return (
-    <section id="processo" aria-labelledby="processo-titulo" className="fit-section relative overflow-x-clip bg-linen py-24 sm:py-32 lg:py-40">
+    <section id="processo" aria-labelledby="processo-titulo" className="fit-section relative overflow-x-clip bg-linen py-16 sm:py-24 lg:py-40">
       <FitBox className="container-site">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-10">
           <div className="lg:col-span-7">
